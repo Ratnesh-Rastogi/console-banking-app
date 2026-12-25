@@ -2,7 +2,7 @@
 
 A menu-driven banking application written in core Java. It runs in the terminal, manages multiple accounts, and saves them to a file so data 
 
-Hello feature testing and feature testing.
+
 
 ## Features
 

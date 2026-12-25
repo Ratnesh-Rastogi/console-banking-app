@@ -1,6 +1,6 @@
 # Console Banking App
 
-A menu-driven banking application written in core Java. It runs in the terminal, manages multiple accounts, and saves them to a file so data persists between runs.
+A menu-driven banking application written in core Java. It runs in the terminal, manages multiple accounts, and saves them to a file so data 
 
 ## Features
 
